@@ -1,0 +1,4 @@
+Task ID,Task,Owner,Status,Actual
+TASK-301,Billing export pipeline,Ananya Rao,In Progress,₹45,000
+TASK-302,Webhook replay worker,Vikram Mehta,Todo,₹22,000
+TASK-303,Search index backfill,Priya Nair,Done,₹60,000

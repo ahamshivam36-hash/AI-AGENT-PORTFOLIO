@@ -1,0 +1,150 @@
+@import "tailwindcss";
+@import "@fontsource/public-sans/400.css";
+@import "@fontsource/public-sans/500.css";
+@import "@fontsource/public-sans/600.css";
+@import "@fontsource/public-sans/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #f6f7f4;
+  --bg-surface: #ffffff;
+  --bg-subtle: #ecefe9;
+  --text-primary: #131816;
+  --text-secondary: #414b46;
+  --text-muted: #58645e;
+  --border-subtle: #d5dcd7;
+  --border-strong: #b4bfb8;
+  --accent-primary: #145345;
+  --accent-primary-hover: #0e3f34;
+  --accent-fg: #ffffff;
+  --accent-tint: #e8f1ee;
+  --accent-tint-text: #104539;
+
+  --sev-high-bg: #fef2f2;
+  --sev-high-border: #f3c1c5;
+  --sev-high-text: #991b1b;
+
+  --sev-med-bg: #fffbeb;
+  --sev-med-border: #f6d57a;
+  --sev-med-text: #92400e;
+
+  --sev-ok-bg: #f0fdf4;
+  --sev-ok-border: #b6ebc8;
+  --sev-ok-text: #166534;
+
+  --llm-bg: #eef2ff;
+  --llm-border: #c7d2fe;
+  --llm-text: #3730a3;
+
+  --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg-canvas: #0f1316;
+  --bg-surface: #161c20;
+  --bg-subtle: #1d252a;
+  --text-primary: #ecf1ee;
+  --text-secondary: #adbbb4;
+  --text-muted: #8a9992;
+  --border-subtle: #283339;
+  --border-strong: #39474f;
+  --accent-primary: #3ca388;
+  --accent-primary-hover: #4db59a;
+  --accent-fg: #071914;
+  --accent-tint: #152e27;
+  --accent-tint-text: #7fd4bc;
+
+  --sev-high-bg: #2a1416;
+  --sev-high-border: #7f1d1d;
+  --sev-high-text: #fca5a5;
+
+  --sev-med-bg: #291f0e;
+  --sev-med-border: #78350f;
+  --sev-med-text: #fcd34d;
+
+  --sev-ok-bg: #0f261b;
+  --sev-ok-border: #166534;
+  --sev-ok-text: #86efac;
+
+  --llm-bg: #1c2238;
+  --llm-border: #3b4875;
+  --llm-text: #c7d2fe;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--accent-tint);
+    color: var(--accent-tint-text);
+  }
+
+  input,
+  textarea,
+  select {
+    caret-color: var(--accent-primary);
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+.font-mono-data {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle palette-matched scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--border-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.05s !important;
+    scroll-behavior: auto !important;
+  }
+}

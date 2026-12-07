@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T00:55:00+05:30",
+  "title": "Design System: Exception Desk",
+  "extensions": {
+    "colorMeta": {
+      "cypress-pine": {
+        "role": "primary",
+        "displayName": "Cypress Pine",
+        "canonical": "#145345",
+        "tonalRamp": [
+          "#071e19",
+          "#0b2e26",
+          "#0e3f34",
+          "#145345",
+          "#247a66",
+          "#3ca388",
+          "#7fd4bc",
+          "#e8f1ee"
+        ]
+      },
+      "mineral-alabaster": {
+        "role": "neutral",
+        "displayName": "Mineral Alabaster",
+        "canonical": "#f6f7f4",
+        "tonalRamp": [
+          "#0f1316",
+          "#161c20",
+          "#1d252a",
+          "#414b46",
+          "#58645e",
+          "#b4bfb8",
+          "#d5dcd7",
+          "#f6f7f4"
+        ]
+      },
+      "crimson-high-bg": {
+        "role": "secondary",
+        "displayName": "High Severity Crimson",
+        "canonical": "#991b1b",
+        "tonalRamp": [
+          "#2a1416",
+          "#5c1618",
+          "#7f1d1d",
+          "#991b1b",
+          "#c53030",
+          "#e57373",
+          "#f3c1c5",
+          "#fef2f2"
+        ]
+      },
+      "amber-med-bg": {
+        "role": "secondary",
+        "displayName": "Medium Severity Amber",
+        "canonical": "#92400e",
+        "tonalRamp": [
+          "#291f0e",
+          "#59300a",
+          "#78350f",
+          "#92400e",
+          "#c46b14",
+          "#f59e0b",
+          "#f6d57a",
+          "#fffbeb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Overview first-viewport thesis headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headers and workbench title."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel headers and alert titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Technical explanations and exception details."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, table headers, badges, and form labels."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Task IDs, row indices, INR totals, ISO dates, and tool logs."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "transition-standard",
+        "value": "150ms cubic-bezier(0.2, 0, 0, 1)",
+        "purpose": "Button hover, badge filter selection, and input focus shifts."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action button used for launching /run and executing sample audits.",
+      "html": "<button class=\"ds-btn-primary\"><svg class=\"ds-icon\" viewBox=\"0 0 20 20\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6.3 2.84A1.5 1.5 0 0 0 4 4.11v11.78a1.5 1.5 0 0 0 2.3 1.27l9.344-5.891a1.5 1.5 0 0 0 0-2.538L6.3 2.84Z\"/></svg><span>Try it</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 8px 16px; border-radius: 8px; border: 1px solid transparent; background: #145345; color: #ffffff; font-family: 'Public Sans', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-primary:hover { background: #0e3f34; } .ds-btn-primary:focus-visible { outline: 2px solid #145345; outline-offset: 2px; } .ds-icon { width: 16px; height: 16px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action button for re-running audits, choosing files, and copying status notes.",
+      "html": "<button class=\"ds-btn-outline\">Choose file</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 16px; border-radius: 8px; border: 1px solid #b4bfb8; background: #ffffff; color: #131816; font-family: 'Public Sans', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-outline:hover { background: #ecefe9; } .ds-btn-outline:focus-visible { outline: 2px solid #145345; outline-offset: 2px; }"
+    },
+    {
+      "name": "Severity Badge",
+      "kind": "chip",
+      "refersTo": "badge-high",
+      "description": "Semantic pill badge communicating High/Medium exception severity or verified execution state.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge-high\">High</span><span class=\"ds-badge ds-badge-med\">Medium</span><span class=\"ds-badge ds-badge-ok\">Zod OK</span></div>",
+      "css": ".ds-badge-row { display: inline-flex; gap: 8px; } .ds-badge { display: inline-flex; align-items: center; border-radius: 9999px; border: 1px solid transparent; padding: 2px 10px; font-family: 'Public Sans', sans-serif; font-size: 12px; font-weight: 500; line-height: 1.35; } .ds-badge-high { background: #fef2f2; border-color: #f3c1c5; color: #991b1b; } .ds-badge-med { background: #fffbeb; border-color: #f6d57a; color: #92400e; } .ds-badge-ok { background: #f0fdf4; border-color: #b6ebc8; color: #166534; }"
+    },
+    {
+      "name": "Date Input Field",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Monospace date input field controlling the As-of evaluation date.",
+      "html": "<input class=\"ds-input\" type=\"date\" value=\"2026-12-07\" aria-label=\"As of date\" />",
+      "css": ".ds-input { min-height: 40px; padding: 6px 12px; border-radius: 8px; border: 1px solid #b4bfb8; background: #ffffff; color: #131816; caret-color: #145345; font-family: 'JetBrains Mono', monospace; font-size: 12px; transition: border-color 150ms ease; } .ds-input:focus { border-color: #145345; outline: none; } .ds-input:focus-visible { outline: 2px solid #145345; outline-offset: 2px; }"
+    },
+    {
+      "name": "Workbench Panel",
+      "kind": "card",
+      "refersTo": "card-panel",
+      "description": "Flat 1px-bordered structural container with a subtle mineral header band.",
+      "html": "<section class=\"ds-panel\"><div class=\"ds-panel-header\"><span>Tool-Call Log</span><span class=\"ds-panel-meta\">4 step(s)</span></div><div class=\"ds-panel-body\">Deterministic Code -> Template Fallback · Non-LLM</div></section>",
+      "css": ".ds-panel { overflow: hidden; border-radius: 12px; border: 1px solid #d5dcd7; background: #ffffff; color: #131816; font-family: 'Public Sans', sans-serif; } .ds-panel-header { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid #d5dcd7; background: #ecefe9; font-size: 14px; font-weight: 700; } .ds-panel-meta { font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 400; color: #58645e; } .ds-panel-body { padding: 16px; font-size: 13px; color: #414b46; }"
+    },
+    {
+      "name": "Navigation Tab",
+      "kind": "nav",
+      "refersTo": "button-ghost",
+      "description": "Top bar navigation link distinguishing active vs inactive routes cleanly.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link ds-nav-active\" href=\"/\">Overview</a><a class=\"ds-nav-link\" href=\"/run\">Run</a></nav>",
+      "css": ".ds-nav { display: inline-flex; gap: 4px; } .ds-nav-link { display: inline-flex; align-items: center; min-height: 36px; padding: 0 12px; border-radius: 8px; font-family: 'Public Sans', sans-serif; font-size: 14px; font-weight: 500; text-decoration: none; color: #414b46; transition: background-color 150ms ease, color 150ms ease; } .ds-nav-link:hover { background: #ecefe9; color: #131816; } .ds-nav-active { background: #e8f1ee; color: #104539; } .ds-nav-link:focus-visible { outline: 2px solid #145345; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Architectural Audit Ledger",
+    "overview": "Exception Desk uses a restrained, tonal-paper aesthetic engineered for technical code reviewers and operational leads auditing financial and schedule spreadsheets. Every surface favors clear hairline structure, explicit verification badges, and generous breathing room over marketing gloss, drop shadows, or synthetic gradients. Both light mode (mineral alabaster and crisp white paper) and dark mode (charcoal slate and elevated graphite) maintain strict contrast parity, letting Cypress Pine direct attention strictly toward primary actions while semantic crimson, amber, indigo, and emerald remain reserved for rule severity, tool actors, and validation outcomes.",
+    "keyCharacteristics": [
+      "Flat tonal layering delineated by hairline borders (1px) with zero ambient drop shadows.",
+      "Self-hosted Public Sans paired with JetBrains Mono strictly for IDs, row numbers, INR currency totals, and tool telemetry.",
+      "Honest status semantics distinguishing LLM Tool Call, Deterministic Code, and Template Fallback · Non-LLM steps."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Restraint Rule",
+        "body": "Crimson, amber, emerald, and indigo never appear as decorative flourishes—every tinted badge or banner corresponds directly to a deterministic severity, actor classification, or validation outcome.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Secondary Ink Rule",
+        "body": "Secondary labels and metadata sit on neutral slate-tinted grays (#414b46 / #58645e) derived from the pine-mineral canvas rather than pure neutral grays.",
+        "section": "colors"
+      },
+      {
+        "name": "The Earned Monospace Rule",
+        "body": "Monospace sets Task ID tokens, spreadsheet row indices (#6), INR (₹) amounts, ISO dates (YYYY-MM-DD), tool identifiers, and Markdown note previews—never generic body paragraphs or decorative eyebrows.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single Elevation Declaration Rule",
+        "body": "Containers declare elevation once with a full 1px border and tonal background; never combine borders with wide drop shadows or add one-sided (border-l-4) accent strips.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep all semantic alert states (high, medium, ok, llm) tied to verified data, validation status, or execution actor identity.",
+      "Do pair JetBrains Mono with font-variant-numeric: tabular-nums on every row number, currency amount, date, and token budget figure.",
+      "Do preserve >= 28px height (>= 44px width on icon/link actions) across mobile and desktop interactive targets.",
+      "Do stack multi-column rule and exception data cleanly below 640px so row details remain readable without horizontal scrolling."
+    ],
+    "donts": [
+      "Don't place uppercase tracked kickers or eyebrow labels above headings.",
+      "Don't use one-sided vertical accent bars (border-l-4) or drop shadows on bordered cards.",
+      "Don't nest bordered cards inside other bordered panels or alerts; use 1px horizontal dividers instead.",
+      "Don't mix icon libraries or substitute emoji/Unicode glyphs—use @heroicons/react exclusively."
+    ]
+  }
+}
