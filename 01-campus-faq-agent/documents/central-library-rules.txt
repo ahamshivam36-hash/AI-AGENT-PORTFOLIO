@@ -1,0 +1,25 @@
+FICTIONAL SAMPLE DOCUMENT — Created for the Campus FAQ Agent student project (Kaveri College of Engineering, Bengaluru). Not an official college policy.
+
+CENTRAL LIBRARY RULES AND BORROWING POLICY
+
+1. OPENING HOURS
+The Central Library in Block B operates Monday to Friday from 08:00 AM to 08:00 PM, and on Saturdays from 09:00 AM to 05:00 PM. The library remains closed on Sundays and gazetted public holidays.
+During the two-week End-Semester Examination fortnight, the ground-floor Reading Hall stays open until 10:30 PM for quiet self-study (no book issue or return transactions are processed after 07:30 PM).
+
+2. BORROWING PRIVILEGES
+Circulating textbooks and technical monographs are issued to enrolled UG and PG students against a valid smart ID card:
+- Undergraduate (B.Tech) students: maximum 4 books at a time for a loan period of 14 calendar days.
+- Postgraduate (M.Tech) students: maximum 6 books at a time for a loan period of 21 calendar days.
+This policy specifies circulating privileges for B.Tech and M.Tech student accounts only.
+
+3. OVERDUE FINES AND RENEWALS
+Students returning circulating books past the due date incur an overdue fine per book:
+- Days 1 to 7 overdue: ₹5 per day per book.
+- Day 8 onward: ₹15 per day per book.
+A student may perform one online renewal extending the loan by 7 calendar days via the Library OPAC portal, provided no other patron has placed a hold reservation on that title and no fines are pending.
+
+4. REFERENCE SECTION AND OVERNIGHT ISSUE
+Books stamped with a red spine label (reference encyclopedias, standard handbooks, and single-copy core texts) are restricted to in-library consultation. Enrolled students may apply for an overnight reference issue after 06:30 PM; the volume must be returned before 09:00 AM on the immediately following working day. Late return of overnight reference books carries a strict penalty of ₹50 per day.
+
+5. LOST OR DAMAGED BOOKS
+Writing, highlighting, or tearing pages constitutes book damage. For a lost or severely damaged book, the borrower must either submit a brand-new copy of the same or newer edition along with a ₹100 cataloging fee, or pay 1.5 times the current catalog list price plus any accrued overdue fines.

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T17:45:00.000Z",
+  "title": "Design System: Research Brief Agent",
+  "extensions": {
+    "colorMeta": {
+      "canvas-light": {
+        "role": "neutral",
+        "displayName": "Light Canvas Ground",
+        "canonical": "#f6f7f9",
+        "tonalRamp": ["#111827", "#374151", "#4b5563", "#6b7280", "#9ca3af", "#d5dae2", "#eef0f4", "#f6f7f9"]
+      },
+      "surface-light": {
+        "role": "neutral",
+        "displayName": "Document Sheet White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#111827", "#4b5563", "#9ca3af", "#d5dae2", "#e5e7eb", "#eef0f4", "#f6f7f9", "#ffffff"]
+      },
+      "cobalt-pencil-light": {
+        "role": "primary",
+        "displayName": "Cobalt Checking Ink",
+        "canonical": "#1642b8",
+        "tonalRamp": ["#0a1d54", "#113494", "#1642b8", "#2454d3", "#4c78ea", "#6b96ff", "#b7cdff", "#ebf1fc"]
+      },
+      "conflict-amber-light": {
+        "role": "secondary",
+        "displayName": "Conflict Ochre Amber",
+        "canonical": "#9a5200",
+        "tonalRamp": ["#3d2100", "#693900", "#9a5200", "#c26c0a", "#e2912b", "#f0a84b", "#f8d39a", "#fef5e7"]
+      },
+      "rejected-carmine-light": {
+        "role": "secondary",
+        "displayName": "Rejected Carmine Pencil",
+        "canonical": "#b4232c",
+        "tonalRamp": ["#450c10", "#7a161d", "#b4232c", "#d63b45", "#e85d66", "#f27b83", "#f8b9bd", "#fdf0f1"]
+      },
+      "canvas-dark": {
+        "role": "neutral",
+        "displayName": "Dark Canvas Ground",
+        "canonical": "#0d1016",
+        "tonalRamp": ["#0d1016", "#141821", "#1b212d", "#2b3344", "#475569", "#9ca6b8", "#cbd5e1", "#eef1f6"]
+      },
+      "cobalt-pencil-dark": {
+        "role": "primary",
+        "displayName": "Cobalt Checking Ink (Dark)",
+        "canonical": "#6b96ff",
+        "tonalRamp": ["#0e1a36", "#172546", "#1d44b0", "#2454d3", "#4f7bf0", "#6b96ff", "#a4c0ff", "#dbe6ff"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Landing promise headline (h1)." },
+      "headline": { "displayName": "Headline", "purpose": "Brief document title and section headings (h2)." },
+      "title": { "displayName": "Title", "purpose": "Brief section headings (h3) and side sheet headers." },
+      "body": { "displayName": "Body", "purpose": "Brief prose, UI labels, tables, and quotes." },
+      "label": { "displayName": "Mono Label", "purpose": "Exhibit codes, numeric step indices, URLs, and provenance lines." }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "150ms ease-out",
+        "purpose": "Button, input, chip, and tab color transitions (reduced to 1ms under prefers-reduced-motion)."
+      }
+    ],
+    "breakpoints": [
+      { "name": "min", "value": "360px" },
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "container", "value": "1120px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary cobalt CTA used for Start research and Run research actions.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><span>Run research</span><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M9.965 11.026a5 5 0 1 1 1.06-1.06l2.755 2.754a.75.75 0 1 1-1.06 1.06l-2.755-2.754ZM10.5 7a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z\" clip-rule=\"evenodd\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 8px 16px; border: none; border-radius: 6px; background: #1642b8; color: #ffffff; font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-primary:hover { background: #113494; } .ds-btn-primary:focus-visible { outline: 2px solid #1642b8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Hairline Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "1px hairline bordered action button for Copy Markdown, Print / Save PDF, and Inspect.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M5 2a1 1 0 0 0-1 1v2H3a2 2 0 0 0-2 2v4a1 1 0 0 0 1 1h2v1a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-1h2a1 1 0 0 0 1-1V7a2 2 0 0 0-2-2h-1V3a1 1 0 0 0-1-1H5Zm5.5 3V3.5h-5V5h5Zm-5 5.5v2h5v-2h-5Z\"/></svg><span>Print / Save PDF</span></button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 6px 12px; border: 1px solid #7e8899; border-radius: 6px; background: #ffffff; color: #111827; font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 600; cursor: pointer; transition: background-color 150ms ease; } .ds-btn-secondary:hover { background: #eef0f4; } .ds-btn-secondary:focus-visible { outline: 2px solid #1642b8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Scope Text Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Hairline-bordered text field with cobalt caret and focus outline.",
+      "html": "<input class=\"ds-input\" type=\"text\" value=\"Global grid-scale battery storage\" aria-label=\"Market topic\" />",
+      "css": ".ds-input { width: 100%; height: 40px; padding: 8px 12px; border: 1px solid #7e8899; border-radius: 6px; background: #ffffff; color: #111827; caret-color: #1642b8; font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 14px; } .ds-input:focus-visible { outline: 2px solid #1642b8; outline-offset: 2px; }"
+    },
+    {
+      "name": "Exhibit Citation Chip",
+      "kind": "chip",
+      "refersTo": "exhibit-chip",
+      "description": "Clickable inline citation chip linking a verified brief figure to its source quote.",
+      "html": "<span class=\"ds-prose\"><span class=\"ds-mark-verified\">€410M</span> <button class=\"ds-exhibit-chip\" type=\"button\">Exhibit A</button></span>",
+      "css": ".ds-prose { font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 15px; color: #111827; } .ds-mark-verified { text-decoration: underline; text-decoration-color: #1642b8; text-decoration-thickness: 2px; text-underline-offset: 3px; font-variant-numeric: tabular-nums; } .ds-exhibit-chip { display: inline-flex; align-items: center; padding: 2px 6px; border: 1px solid #d5dae2; border-radius: 4px; background: #ebf1fc; color: #1642b8; font-family: 'JetBrains Mono Variable', 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; cursor: pointer; } .ds-exhibit-chip:hover { border-color: #1642b8; }"
+    },
+    {
+      "name": "Verification Status Badges",
+      "kind": "custom",
+      "refersTo": "status-badge-verified",
+      "description": "Icon-plus-text status badges ensuring verification status is never conveyed by color alone.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-badge ds-badge-ok\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14Zm3.844-8.791a.75.75 0 0 0-1.188-.918l-3.7 4.79-1.649-1.833a.75.75 0 1 0-1.114 1.004l2.25 2.5a.75.75 0 0 0 1.15-.043l4.25-5.5Z\" clip-rule=\"evenodd\"/></svg><span>Verified</span></span><span class=\"ds-badge ds-badge-warn\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M8 1.5a.75.75 0 0 1 .75.75V3h4a.75.75 0 0 1 0 1.5h-.29l1.397 3.258a.75.75 0 0 1-.037.667A2.752 2.752 0 0 1 11.5 9.75a2.752 2.752 0 0 1-2.32-1.325.75.75 0 0 1-.037-.667L10.54 4.5H8.75v8.25h2.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.5V4.5H5.46l1.397 3.258a.75.75 0 0 1-.037.667A2.752 2.752 0 0 1 4.5 9.75a2.752 2.752 0 0 1-2.32-1.325.75.75 0 0 1-.037-.667L3.54 4.5H3.25a.75.75 0 0 1 0-1.5h4v-.75A.75.75 0 0 1 8 1.5Z\"/></svg><span>Conflict</span></span><span class=\"ds-badge ds-badge-bad\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 16 16\" fill=\"currentColor\" aria-hidden=\"true\"><path fill-rule=\"evenodd\" d=\"M8 15A7 7 0 1 0 8 1a7 7 0 0 0 0 14Zm2.78-4.22a.75.75 0 0 1-1.06 0L8 9.06l-1.72 1.72a.75.75 0 1 1-1.06-1.06L6.94 8 5.22 6.28a.75.75 0 0 1 1.06-1.06L8 6.94l1.72-1.72a.75.75 0 1 1 1.06 1.06L9.06 8l1.72 1.72a.75.75 0 0 1 0 1.06Z\" clip-rule=\"evenodd\"/></svg><span>Rejected</span></span></div>",
+      "css": ".ds-badge-row { display: flex; gap: 8px; flex-wrap: wrap; } .ds-badge { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 4px; font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 600; } .ds-badge-ok { background: #ebf1fc; border: 1px solid #d5dae2; color: #1642b8; } .ds-badge-warn { background: #fef5e7; border: 1px solid #e2b878; color: #9a5200; } .ds-badge-bad { background: #fdf0f1; border: 1px solid #e7b3b7; color: #b4232c; }"
+    },
+    {
+      "name": "Verbatim Quote Block",
+      "kind": "card",
+      "refersTo": "quote-block",
+      "description": "Full 1px bordered subtle quote container highlighting the matched figure inside fetched source prose.",
+      "html": "<blockquote class=\"ds-quote\">“Municipal utilities disclosed <mark class=\"ds-quote-mark\">€410 million</mark> in contracted thermal spending during fiscal 2025.”</blockquote>",
+      "css": ".ds-quote { margin: 0; padding: 16px; border: 1px solid #d5dae2; border-radius: 6px; background: #eef0f4; color: #111827; font-family: 'Source Sans 3 Variable', 'Source Sans 3', system-ui, sans-serif; font-size: 15px; line-height: 1.55; } .ds-quote-mark { background: #ebf1fc; color: #111827; border-bottom: 2px solid #1642b8; padding: 0 3px; border-radius: 2px; font-weight: 600; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Authenticated Research Sheet",
+    "overview": "Research Brief Agent is designed around a calm, monochrome research-document workspace inspired by neutral editorial canvases, paired strictly with two focused analytical conventions: Fact-Checker's Blue-Pencil verification marks on numeric claims and lettered Exhibit numbering (Exhibit A, Exhibit B, Exhibit C) linking every published number to its verbatim source quote.\n\nThe visual system rejects ornamental SaaS clichés — purple gradients, glowing orbs, frosted glassmorphism, paper grain textures, decorative rubber stamps, and generic feature-card grids. Hierarchy is achieved through crisp 1px hairline rules, clear spacing ratios, tabular numeracy, and high-contrast ink over flat surfaces across both light and dark themes, folding cleanly into a single printed A4 page.",
+    "keyCharacteristics": [
+      "Neutral monochrome canvas supporting both daylight study and dark-room reading at WCAG AA contrast",
+      "One shared typographic family (Source Sans 3) with JetBrains Mono reserved strictly for exhibit IDs, indices, URLs, and provenance strings",
+      "Blue-Pencil verification underlines and strikethroughs reserved exclusively for verified, conflicting, and rejected figures — always paired with explicit text and @heroicons/react icons",
+      "Zero drop shadows or nested rounded cards; single 1px hairline separation throughout"
+    ],
+    "rules": [
+      {
+        "name": "The Blue-Pencil Restraint Rule",
+        "body": "Verification inks (Cobalt underline, Amber dashed underline, Carmine strikethrough) appear solely on claim verification states, citations, and primary action buttons — never as decorative page ornaments.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never-Color-Alone Rule",
+        "body": "Every verified, conflicting, rejected, partial, or rate-limited state pairs color with explicit label copy and a distinct @heroicons/react icon.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numeracy Rule",
+        "body": "Every numeric claim, counter, duration, and table cell uses font-variant-numeric: tabular-nums so competing figures align cleanly in comparison strips and tables.",
+        "section": "typography"
+      },
+      {
+        "name": "The Single-Border Rule",
+        "body": "Never stack drop shadows onto 1px bordered containers, and never place rounded bordered cards inside other rounded bordered cards — divide sub-regions with interior horizontal or vertical hairline rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do mark every verification status with both an explicit text label and a @heroicons/react icon alongside color.",
+      "Do keep Source Sans 3 Variable across all prose/UI and restrict JetBrains Mono Variable to Exhibit codes, step numbers, URLs, and numeric provenance.",
+      "Do keep every figure inside A4 briefs paired with an interactive [Exhibit X] citation button."
+    ],
+    "donts": [
+      "Don't add paper textures, rubber stamps, diagonal watermarks, eyebrows/kickers above headings, or one-sided colored border bars (border-l-4) on rounded boxes.",
+      "Don't install or reference lucide-react or substitute Unicode glyphs/emoji for icons.",
+      "Don't render untrusted web text with dangerouslySetInnerHTML or open .invalid sample URLs as live external links."
+    ]
+  }
+}

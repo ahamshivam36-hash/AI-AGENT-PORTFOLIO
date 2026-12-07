@@ -1,0 +1,23 @@
+FICTIONAL SAMPLE DOCUMENT — Created for the Campus FAQ Agent student project (Kaveri College of Engineering, Bengaluru). Not an official college policy.
+
+ATTENDANCE POLICY — DEPARTMENT OF COMPUTER SCIENCE & ENGINEERING
+
+1. MINIMUM ATTENDANCE REQUIREMENT
+Every student must maintain a minimum of 75% attendance separately in each registered theory course and each laboratory course to be eligible to appear for the End-Semester Examination (ESE). Attendance is counted from the official semester start date up to the final day of instruction announced on the Academic Calendar. There is no automatic grace percentage or bonus attendance marks for high test scores.
+
+2. MEDICAL CONDONATION
+Students whose attendance in a course falls between 65% and 74.9% may apply for attendance condonation strictly on documented medical grounds (hospitalization, surgery, contagious illness) or bereavement in the immediate family.
+- To apply, the student must submit Form ATT-M along with a certificate from a registered medical practitioner and supporting hospital/prescription records to the Head of Department within 5 working days of resuming classes.
+- Approved condonation applications carry a processing fee of ₹500 per semester.
+- Attendance strictly below 65% is never condonable under any circumstance.
+
+3. DUTY LEAVE FOR CO-CURRICULAR EVENTS
+Students representing the institute at approved inter-college hackathons, IEEE or ACM student conferences, NCC/NSS national camps, or university-level sports tournaments may claim Duty Leave up to a maximum of 8 working days per semester.
+- Duty Leave requires prior written approval from both the Faculty Advisor and the Head of Department at least 3 working days before the event.
+- Post-event claims without pre-approval or participation certificates are rejected automatically.
+
+4. SHORTAGE NOTICES AND DETENTION
+Department coordinators publish interim attendance warnings at Week 5 and Week 10 on the Student Portal. Students finishing the semester below 65% (or below 75% without an approved condonation/duty-leave adjustment) receive an NE (Not Eligible) status for that course, cannot write the ESE, and must re-register for the course in the summer fast-track term or the next regular offering.
+
+5. CALCULATION AND PORTAL QUERIES
+Faculty update daily lecture and lab attendance within 48 hours of each class. Discrepancies in recorded attendance must be reported to the respective course instructor in writing within 7 calendar days of the missed entry; requests raised at the end of the semester cannot be verified or edited.

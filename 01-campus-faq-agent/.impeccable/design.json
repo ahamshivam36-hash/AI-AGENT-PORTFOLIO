@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T08:10:00.000Z",
+  "title": "Design System: Campus FAQ Agent",
+  "extensions": {
+    "colorMeta": {
+      "enamel-green": {
+        "role": "primary",
+        "displayName": "Enamel Bottle-Green",
+        "canonical": "oklch(34% 0.068 162)",
+        "tonalRamp": [
+          "oklch(17% 0.032 162)",
+          "oklch(24% 0.048 162)",
+          "oklch(34% 0.068 162)",
+          "oklch(44% 0.075 162)",
+          "oklch(58% 0.065 162)",
+          "oklch(74% 0.045 162)",
+          "oklch(88% 0.022 162)",
+          "oklch(96% 0.008 162)"
+        ]
+      },
+      "corridor-spine": {
+        "role": "primary",
+        "displayName": "Corridor Spine",
+        "canonical": "oklch(26% 0.052 162)",
+        "tonalRamp": [
+          "oklch(14% 0.024 162)",
+          "oklch(20% 0.038 162)",
+          "oklch(26% 0.052 162)",
+          "oklch(36% 0.055 162)",
+          "oklch(50% 0.048 162)",
+          "oklch(68% 0.032 162)",
+          "oklch(84% 0.016 162)",
+          "oklch(94% 0.006 162)"
+        ]
+      },
+      "refusal-ochre": {
+        "role": "secondary",
+        "displayName": "Refusal Brass-Ochre",
+        "canonical": "oklch(50% 0.125 68)",
+        "tonalRamp": [
+          "oklch(22% 0.048 68)",
+          "oklch(34% 0.088 68)",
+          "oklch(50% 0.125 68)",
+          "oklch(62% 0.132 68)",
+          "oklch(74% 0.118 72)",
+          "oklch(84% 0.082 78)",
+          "oklch(92% 0.042 82)",
+          "oklch(97% 0.022 85)"
+        ]
+      },
+      "error-crimson": {
+        "role": "semantic",
+        "displayName": "Error Crimson",
+        "canonical": "oklch(47% 0.175 26)",
+        "tonalRamp": [
+          "oklch(22% 0.075 26)",
+          "oklch(34% 0.128 26)",
+          "oklch(47% 0.175 26)",
+          "oklch(58% 0.165 26)",
+          "oklch(68% 0.132 26)",
+          "oklch(80% 0.085 26)",
+          "oklch(90% 0.038 26)",
+          "oklch(96% 0.015 26)"
+        ]
+      },
+      "chalk-plaster": {
+        "role": "neutral",
+        "displayName": "Chalk Plaster",
+        "canonical": "oklch(97% 0.004 150)",
+        "tonalRamp": [
+          "oklch(17% 0.014 156)",
+          "oklch(23% 0.018 156)",
+          "oklch(36% 0.022 156)",
+          "oklch(52% 0.020 156)",
+          "oklch(68% 0.016 156)",
+          "oklch(84% 0.012 154)",
+          "oklch(93% 0.008 152)",
+          "oklch(97% 0.004 150)"
+        ]
+      },
+      "sage-rail": {
+        "role": "neutral",
+        "displayName": "Cool-Sage Rail",
+        "canonical": "oklch(93% 0.009 152)",
+        "tonalRamp": [
+          "oklch(19% 0.015 156)",
+          "oklch(26% 0.019 156)",
+          "oklch(39% 0.022 156)",
+          "oklch(54% 0.020 154)",
+          "oklch(70% 0.016 154)",
+          "oklch(85% 0.012 152)",
+          "oklch(93% 0.009 152)",
+          "oklch(98% 0.004 150)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Hero",
+        "purpose": "Landing page vitreous-enamel plaque H1 headline only."
+      },
+      "headline": {
+        "displayName": "Section Headline",
+        "purpose": "Page section headings and /ask empty-state welcome."
+      },
+      "title": {
+        "displayName": "Notice Title",
+        "purpose": "Question headings inside noticeboard cards and Sheet panels."
+      },
+      "body": {
+        "displayName": "Policy Prose",
+        "purpose": "Cited answer text and explanations capped at 62-66ch."
+      },
+      "mono": {
+        "displayName": "Tabular Telemetry",
+        "purpose": "Chunk IDs, cosine similarity scores, call numbers, and hints."
+      }
+    },
+    "shadows": [
+      {
+        "name": "enamel-plaque-inset",
+        "value": "inset 0 0 0 5px #113D2E, inset 0 0 0 6px rgba(244, 246, 244, 0.22)",
+        "purpose": "Double-ruled recessed perimeter on the bottle-green enamel hero plaque."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-calibrate",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "200ms threshold-marker and drawer slide deceleration; disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Enamel Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action button for submitting questions and opening workspace views.",
+      "html": "<button class=\"ds-btn-primary\">Send <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border-radius: 3px; border: 1px solid #113D2E; background: #113D2E; color: #F4F6F4; font-family: 'Archivo', sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; transition: opacity 150ms ease; } .ds-btn-primary:hover { opacity: 0.9; } .ds-btn-primary:focus-visible { outline: 2px solid #113D2E; outline-offset: 2px; }"
+    },
+    {
+      "name": "Chalk Enamel Hero CTA",
+      "kind": "button",
+      "refersTo": "button-chalk",
+      "description": "High-contrast chalk-white primary CTA placed inside the dark bottle-green hero plaque.",
+      "html": "<a href=\"#ask\" class=\"ds-btn-chalk\">Ask a question <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3\"/></svg></a>",
+      "css": ".ds-btn-chalk { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 10px 16px; border-radius: 3px; border: 1px solid #F4F6F4; background: #F4F6F4; color: #0B2A1F; font-family: 'Archivo', sans-serif; font-size: 14px; font-weight: 700; text-decoration: none; transition: opacity 150ms ease; } .ds-btn-chalk:hover { opacity: 0.9; } .ds-btn-chalk:focus-visible { outline: 2px solid #F4F6F4; outline-offset: 2px; }"
+    },
+    {
+      "name": "Citation Chip",
+      "kind": "chip",
+      "refersTo": "citation-chip",
+      "description": "Interactive source pointer opening the verbatim chunk passage in a Sheet drawer.",
+      "html": "<button class=\"ds-citation-chip\"><svg viewBox=\"0 0 24 24\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/></svg><span class=\"ds-mono\">[ATT-01]</span><span class=\"ds-sec\">1. MINIMUM ATTENDANCE REQUIREMENT</span><span class=\"ds-mono\">p.1</span></button>",
+      "css": ".ds-citation-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; max-width: 100%; padding: 8px 10px; border-radius: 2px; border: 1px solid #1B5E47; background: #EDF3EF; color: #113D2E; font-family: 'Archivo', sans-serif; font-size: 12px; font-weight: 600; cursor: pointer; } .ds-citation-chip .ds-mono { font-family: 'JetBrains Mono', monospace; white-space: nowrap; } .ds-citation-chip .ds-sec { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .ds-citation-chip:hover { opacity: 0.85; } .ds-citation-chip:focus-visible { outline: 2px solid #113D2E; outline-offset: 2px; }"
+    },
+    {
+      "name": "Verified Answer Notice Card",
+      "kind": "card",
+      "refersTo": "card-verified",
+      "description": "Four-sided notice frame with a solid bottle-green header strip for grounded, cited responses.",
+      "html": "<article class=\"ds-card-verified\"><div class=\"ds-card-head\"><span>SAMPLE · CITED</span><span>SCORE 0.75</span></div><div class=\"ds-card-body\"><h3>Minimum attendance for end-semester exams</h3><p>Students must maintain at least 75% attendance in each registered theory and laboratory course.</p></div></article>",
+      "css": ".ds-card-verified { border: 1px solid #C6D0C9; background: #FFFFFF; color: #151E19; font-family: 'Archivo', sans-serif; } .ds-card-verified .ds-card-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: #113D2E; color: #F4F6F4; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-card-verified .ds-card-body { padding: 20px; } .ds-card-verified h3 { margin: 0 0 8px; font-size: 18px; font-weight: 700; } .ds-card-verified p { margin: 0; font-size: 15px; line-height: 1.6; max-width: 66ch; }"
+    },
+    {
+      "name": "Honest Refusal Notice Card",
+      "kind": "card",
+      "refersTo": "card-refusal",
+      "description": "Brass-ochre framed card distinguishing honest below-threshold or ungrounded refusals from API errors.",
+      "html": "<article class=\"ds-card-refusal\"><div class=\"ds-card-head\"><span>SAMPLE · NOT COVERED</span><span>SCORE 0.15</span></div><div class=\"ds-card-body\"><div class=\"ds-quote\">\"I don't know. This isn't covered in the department documents.\"</div><p>Best cosine similarity stayed below the 0.52 cutoff, so the language model was skipped.</p></div></article>",
+      "css": ".ds-card-refusal { border: 1px solid #C99D52; background: #FFFFFF; color: #151E19; font-family: 'Archivo', sans-serif; } .ds-card-refusal .ds-card-head { display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: #8A5508; color: #FFFFFF; font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; } .ds-card-refusal .ds-card-body { padding: 20px; } .ds-card-refusal .ds-quote { border: 1px solid #C99D52; background: #FBF4E6; color: #613B04; padding: 14px 16px; font-size: 15px; font-weight: 700; margin-bottom: 12px; } .ds-card-refusal p { margin: 0; font-size: 14px; color: #3D4C43; line-height: 1.5; }"
+    },
+    {
+      "name": "Question Composer Field",
+      "kind": "input",
+      "refersTo": "composer-input",
+      "description": "Auto-growing standalone query input with strong border contrast and accessible focus outline.",
+      "html": "<textarea class=\"ds-composer\" rows=\"1\" placeholder=\"Ask about department policies...\"></textarea>",
+      "css": ".ds-composer { width: 100%; min-height: 44px; padding: 10px 14px; border-radius: 3px; border: 1px solid #62776C; background: #F4F6F4; color: #151E19; font-family: 'Archivo', sans-serif; font-size: 15px; line-height: 1.4; resize: none; } .ds-composer::placeholder { color: #3D4C43; } .ds-composer:focus-visible { outline: 2px solid #113D2E; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Enamel Academic Wayfinding",
+    "overview": "Campus FAQ Agent draws its visual language from Indian engineering institute vitreous-enamel block plates, painted corridor noticeboards, and departmental allocation desks. Rather than imitating a consumer AI chat toy, every surface behaves like a calm, authoritative academic reference counter: bottle-green enamel marks official structure and verified citations, warm brass-ochre marks policy boundaries where a question is honestly refused, and crimson is strictly isolated to technical or rate-limit errors.\n\nBoth the landing page (/) and the question workspace (/ask) share one restrained architectural grammar in light and dark modes. Surfaces rely on crisp 1px structural rules, flat chalk-plaster or nocturnal slate-green grounds, tabular numerals for similarity measurements, and self-hosted neo-grotesk type with generous 62-66ch reading measures.",
+    "keyCharacteristics": [
+      "Double-ruled vitreous bottle-green enamel plaques anchor navigation and verified citations without decorative gradients or floating blurs.",
+      "Strict tri-state semantic clarity separates verified answers (bottle-green), non-error policy refusals (brass-ochre), and technical failures (crimson).",
+      "Calibrated cosine-similarity threshold rails (0.00-1.00) paired with 3-letter call-number prefixes (ADM, ATT, EXM, FEE, HST, LIB, TTB) link claims straight to verbatim source passages.",
+      "Sharp architectural corners (2px-4px max), full 4-sided borders, and zero ambient drop shadows across both light and dark registers."
+    ],
+    "rules": [
+      {
+        "name": "The Exclusive Refusal Ochre Rule",
+        "body": "Brass-ochre headers and warm parchment tints appear exclusively on non-error corpus refusals, out-of-scope sample triggers, and the threshold cutoff pin—never on server offline alerts, missing-index warnings, or rate-limit errors.",
+        "section": "colors"
+      },
+      {
+        "name": "The Error Isolation Rule",
+        "body": "Crimson appears strictly for network failures, 4xx/5xx server errors, character-limit violations, and 429 rate-limit notices.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measured Monospace Rule",
+        "body": "JetBrains Mono with tabular-nums is restricted strictly to data measurements, cosine similarity scores, chunk IDs ([ATT-01]), 3-letter call numbers, file names, and keyboard hints—never used for body prose or decorative slogans.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Never introduce soft drop shadows, glowing halos, hard neobrutalist block shadows, or frosted-glass blur layers; separation comes from surface contrast and 1px rules.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep all functional metadata, scores, and sidebar labels at 12px (0.75rem) or larger with tabular-nums.",
+      "Do mark sample figures directly alongside their values (SAMPLE · CITED) so readers distinguish fictional demonstration outputs from official university policies.",
+      "Do use @heroicons/react exclusively across every icon slot, with consistent 16px-20px sizing.",
+      "Do test every focusable control inside both .bg-enamel and .bg-surface in both light and dark themes."
+    ],
+    "donts": [
+      "Don't place floating eyebrow kickers directly above h1-h3 headings; fold numbers or status directly into headings or top plate bands.",
+      "Don't style honest corpus refusals and technical/rate-limit/missing-index errors with the same color role.",
+      "Don't introduce purple gradients, glassmorphism, glowing orbs, emoji icons, hard offset 4px 4px 0 shadows, or generic three-card SaaS feature rows.",
+      "Don't use one-sided border-left accent stripes on cards or callouts; keep borders four-sided or top-band structured."
+    ]
+  }
+}

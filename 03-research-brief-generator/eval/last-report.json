@@ -1,0 +1,37 @@
+{
+  "mode": "live",
+  "executedAt": "2026-12-07T14:29:25.365Z",
+  "topicCount": 1,
+  "passedCount": 1,
+  "totalVerified": 11,
+  "totalRejected": 13,
+  "totalUncitedStripped": 0,
+  "totalTokensUsed": 16970,
+  "avgQuoteMatchRatePct": 100,
+  "avgCitationCoveragePct": 100,
+  "totalTimeMs": 197523,
+  "results": [
+    {
+      "id": "topic-01-grid-batteries",
+      "topic": "Global grid-scale battery storage",
+      "category": "standard",
+      "expectedStatus": "complete",
+      "actualStatus": "complete",
+      "verifiedCount": 11,
+      "rejectedCount": 13,
+      "rejectedByStage": {
+        "injection_filter": 0,
+        "code_quote_match": 0,
+        "code_figure_match": 0,
+        "semantic_check": 13,
+        "final_scan": 0
+      },
+      "uncitedStripped": 0,
+      "tokensUsed": 16970,
+      "quoteMatchRate": 100,
+      "citationCoverage": 100,
+      "durationMs": 197523,
+      "passed": true
+    }
+  ]
+}

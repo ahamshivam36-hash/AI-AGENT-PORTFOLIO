@@ -1,0 +1,175 @@
+@import "@fontsource/archivo/400.css";
+@import "@fontsource/archivo/500.css";
+@import "@fontsource/archivo/600.css";
+@import "@fontsource/archivo/700.css";
+@import "@fontsource/archivo/800.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+@import "@fontsource/jetbrains-mono/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F4F6F4;
+  --bg-surface: #FFFFFF;
+  --bg-rail: #E7ECE8;
+  --bg-enamel: #113D2E;
+  --bg-spine: #0B2A1F;
+
+  --text-primary: #151E19;
+  --text-secondary: #3D4C43;
+  --text-on-enamel: #F4F6F4;
+  --text-on-enamel-muted: #CBE0D4;
+
+  --border-subtle: #C6D0C9;
+  --border-strong: #62776C;
+
+  --accent-verified: #113D2E;
+  --accent-verified-bg: #EDF3EF;
+  --accent-verified-border: #1B5E47;
+
+  --refusal-band: #8A5508;
+  --refusal-bg: #FBF4E6;
+  --refusal-border: #C99D52;
+  --refusal-ink: #613B04;
+  --cutoff-pin: #8A5508;
+
+  --error-band: #A62018;
+  --error-bg: #FDF2F1;
+  --error-border: #DF9B96;
+  --error-ink: #7A1711;
+
+  --brass-rule: #A66910;
+  --brass-on-enamel: #F4D9A0;
+  --brass-badge-border: #C99D52;
+
+  --focus-ring: #113D2E;
+}
+
+.dark {
+  --bg-canvas: #0C1310;
+  --bg-surface: #131E19;
+  --bg-rail: #101915;
+  --bg-enamel: #184233;
+  --bg-spine: #09110E;
+
+  --text-primary: #E6EDE8;
+  --text-secondary: #A9BDB1;
+  --text-on-enamel: #F0F5F2;
+  --text-on-enamel-muted: #C4D9CD;
+
+  --border-subtle: #2A3B32;
+  --border-strong: #5F7E6D;
+
+  --accent-verified: #74CDA4;
+  --accent-verified-bg: #142E23;
+  --accent-verified-border: #3B8564;
+
+  --refusal-band: #7C4C06;
+  --refusal-bg: #221A0D;
+  --refusal-border: #94651D;
+  --refusal-ink: #F2C97D;
+  --cutoff-pin: #E5A93B;
+
+  --error-band: #8F1D16;
+  --error-bg: #261211;
+  --error-border: #8F3731;
+  --error-ink: #F8A59F;
+
+  --brass-rule: #94651D;
+  --brass-on-enamel: #F2C97D;
+  --brass-badge-border: #B3812F;
+
+  --focus-ring: #7AD1AA;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100%;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    caret-color: var(--accent-verified);
+  }
+
+  ::selection {
+    background-color: var(--bg-enamel);
+    color: var(--text-on-enamel);
+  }
+
+  .dark ::selection {
+    background-color: #27644E;
+    color: #F4F6F4;
+  }
+
+  a {
+    text-underline-offset: 3px;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  .bg-enamel :focus-visible,
+  .bg-spine :focus-visible {
+    outline-color: var(--text-on-enamel);
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--border-strong);
+    border-radius: 2px;
+  }
+}
+
+.enamel-plaque {
+  box-shadow:
+    inset 0 0 0 5px var(--bg-enamel),
+    inset 0 0 0 6px rgba(244, 246, 244, 0.22);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-pulse {
+    animation: none !important;
+  }
+
+  [data-state='open'],
+  [data-state='closed'] {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}
