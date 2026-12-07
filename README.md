@@ -67,11 +67,13 @@ An evidence-grounded research synthesis pipeline powered by Tavily live web sear
 
 ## 04. Workflow Automation Agent (`./04-workflow-automation-agent`)
 
-An autonomous task-orchestration agent focused on multi-step tool calling, structured state validation, and graceful exception recovery.
+An agent that checks a project tracker spreadsheet, flags exceptions and drafts a status note using LLM tool calling.
 
 ### Key Capabilities
-* **Deterministic Tool Routing:** Executes multi-step operational workflows with validated JSON inputs and outputs.
-* **Exception Handling & Fallbacks:** Detects tool failures or ambiguous states and routes edge cases for human review.
+
+- **Rule-based checks:** Six exception rules run in code, with schema-validated tool inputs and outputs.
+- **Verified notes:** Figures in the AI-written note are checked against the computed results, and the note stays editable for human review.
+- **Graceful fallback:** If the Groq API is unavailable or rate limited, a clearly labelled template note is produced.
 
 ---
 
